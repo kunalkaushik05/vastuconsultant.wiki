@@ -16,3 +16,5 @@ He has won more than 100 awards, rewards, Gold Medals, and Certificates for his 
 He has provided On-Site Vastu Consultations in Countries such as Canada, Switzerland, Japan, Australia, United Kingdom, Germany, Sweden, Netherlands, Norway, New Zealand, France, Finland, Singapore, Italy, United Arab Emirates, Spain, Brazil, Greece, Thailand, Indonesia, Saudi Arabia, Malaysia, Poland, Turkey, Egypt, South Africa, Argentina, Ghana, etc.
 
 Dr. Kunal Kaushik is the only Vastu Consultant in the World who follows the guidelines of International organizations like WHO, IGBC, USEPA, MNRE, GRIHA, etc for Vastu Consultation.
+
+[Vastu Consultant](https://kunalvastu.com/), [Dr Kunal Kaushik Vastu](https://kunalvastu.com/), [Kunal Kaushik Vastu Consultant](https://kunalvastu.com/), [Vastu Expert](https://kunalvastu.com/)
